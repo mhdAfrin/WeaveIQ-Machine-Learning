@@ -1,0 +1,6 @@
+Prefer,Review,Pearson r
+Req_Finish_Fabrics,Req_grey_fabric,0.9998428668753777
+Req_Finish_Fabrics,Req_beam_length(yds),0.9997043860141119
+Req_Finish_Fabrics,Rec_Beam_length(yds),0.9960084063282847
+Total_pdn_per_order,Previous_pdn,0.9837444548765275
+Total_pdn_per_order,Total_pdn_m/c,0.957000942256422
